@@ -1,5 +1,5 @@
 ## 3D Printing
-* [[Ppoor Man's 3D Printer|https://hackaday.io/project/164828-poor-mans-mini-3d-printer]] by [[Juan Karlo Licudine|juan-karlo-licudine]]
+* [[Poor Man's 3D Printer|https://hackaday.io/project/164828-poor-mans-mini-3d-printer]] by [[Juan Karlo Licudine|juan-karlo-licudine]]
 
 ## Aeromodelling / Aircrafts
 * [[Synerflight Drones|https://www.youtube.com/watch?time_continue=139&v=qbnqn2Ey_Co&feature=emb_title]] by [[Clifford Co|clifford-co]]
