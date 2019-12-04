@@ -3,4 +3,4 @@
 * Christopher Misola
 * Clifford Co
 * Ferdinand Garo Menor
-* Juan Karlo Licudine
+* [[Juan Karlo Licudine|juan-karlo-licudine]]
