@@ -3,6 +3,12 @@
 * [[Maker Mindanao|https://www.facebook.com/groups/395471190816150/]]
 * [[Manila Mini Maker Faire|https://manila.makerfaire.com/]]
 
+## Special Interests
+* [[Drone Developers Philippines|https://www.facebook.com/groups/dronedevelopersph/]]
+
+## Maker Spaces
+* [[MakerSpace Manila|https://spark.adobe.com/page/ixxGZ/?fbclid=IwAR1jWCxggUkmDE7EO3Z06t-EO2XXr5fvZjt50QF8dpwEsDCGNaj0xUty7MY]]
+
 ## FAB LABs
 ### NCR
 * [[Animo Labs Technology Business Incubator|https://fablabs.io/labs/animolabs]]
@@ -32,9 +38,3 @@
 * [[Digihub - FAB LAB Davao|https://fablabs.io/labs/digihubfablabdavao]]
 * [[FAB LAB Mindanao|https://fablabs.io/labs/fablabmindanao]]
 * [[Zamboanga Peninsula FabLab|https://fablabs.io/labs/zamboangapeninsulafablab]]
-
-## Maker Spaces
-* [[MakerSpace Manila|https://spark.adobe.com/page/ixxGZ/?fbclid=IwAR1jWCxggUkmDE7EO3Z06t-EO2XXr5fvZjt50QF8dpwEsDCGNaj0xUty7MY]]
-
-## Special Interests
-* [[Drone Developers Philippines|https://www.facebook.com/groups/dronedevelopersph/]]
